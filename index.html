@@ -1,0 +1,1299 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>国家重点研发计划重点专项2027年度项目综合绩效评价动员会 · 会议纪要与实操指南</title>
+<meta name="description" content="2026年12月17日农业农村部科技发展中心动员会核心要点整理：评价流程、8类指标认定、科技报告编制、财务审计红线与科学数据汇交实操。" />
+<style>
+  :root {
+    --bg: #f6f8fa;
+    --surface: #ffffff;
+    --surface-alt: #f1f5f9;
+    --ink: #0f172a;
+    --ink-2: #334155;
+    --ink-3: #64748b;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --brand: #14532d;
+    --brand-mid: #15803d;
+    --brand-soft: #ecfdf5;
+    --brand-border: #bbf7d0;
+    --accent: #1d4ed8;
+    --accent-soft: #eff6ff;
+    --accent-border: #bfdbfe;
+    --warn: #b45309;
+    --warn-soft: #fffbeb;
+    --warn-border: #fde68a;
+    --danger: #b91c1c;
+    --danger-soft: #fef2f2;
+    --danger-border: #fecaca;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.06);
+    --radius: 14px;
+    --radius-sm: 8px;
+  }
+
+  [data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-alt: #1e293b;
+    --ink: #f1f5f9;
+    --ink-2: #cbd5e1;
+    --ink-3: #94a3b8;
+    --border: #1f2937;
+    --border-strong: #334155;
+    --brand: #4ade80;
+    --brand-mid: #22c55e;
+    --brand-soft: rgba(34, 197, 94, 0.12);
+    --brand-border: rgba(34, 197, 94, 0.3);
+    --accent: #60a5fa;
+    --accent-soft: rgba(59, 130, 246, 0.12);
+    --accent-border: rgba(59, 130, 246, 0.3);
+    --warn: #fbbf24;
+    --warn-soft: rgba(245, 158, 11, 0.12);
+    --warn-border: rgba(245, 158, 11, 0.32);
+    --danger: #f87171;
+    --danger-soft: rgba(239, 68, 68, 0.12);
+    --danger-border: rgba(239, 68, 68, 0.32);
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 74px; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+    font-size: 15px;
+    line-height: 1.72;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(135deg, #0f3d23 0%, #14532d 52%, #1e3a5f 100%);
+    color: #f8fafc;
+    padding: 42px 20px 36px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 88% 18%, rgba(74, 222, 128, 0.16), transparent 42%),
+                radial-gradient(circle at 12% 88%, rgba(96, 165, 250, 0.14), transparent 44%);
+    pointer-events: none;
+  }
+  .hero-inner {
+    max-width: 1020px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+  }
+  .hero-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+  }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    color: #f0fdf4;
+    letter-spacing: 0.02em;
+  }
+  .hero-actions {
+    display: flex;
+    gap: 8px;
+  }
+  .btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background 0.15s ease;
+  }
+  .btn-ghost:hover { background: rgba(255, 255, 255, 0.2); }
+
+  .hero h1 {
+    margin: 0 0 10px;
+    font-size: clamp(22px, 3.6vw, 32px);
+    line-height: 1.28;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+  .hero-sub {
+    margin: 0 0 22px;
+    font-size: 14.5px;
+    color: rgba(241, 245, 249, 0.86);
+    max-width: 780px;
+  }
+  .meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 22px;
+    font-size: 13.5px;
+    color: rgba(240, 253, 244, 0.92);
+    margin-bottom: 24px;
+  }
+  .meta-item { display: inline-flex; align-items: center; gap: 6px; }
+
+  .kpi-strip {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .kpi-card {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 11px;
+    padding: 13px 15px;
+    backdrop-filter: blur(6px);
+  }
+  .kpi-num {
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.25;
+  }
+  .kpi-label {
+    font-size: 12.5px;
+    color: rgba(226, 232, 240, 0.88);
+    margin-top: 3px;
+  }
+
+  /* Sticky Nav */
+  .nav-wrap {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow-sm);
+  }
+  .nav-inner {
+    max-width: 1020px;
+    margin: 0 auto;
+    padding: 0 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .nav-links {
+    display: flex;
+    overflow-x: auto;
+    scrollbar-width: none;
+    gap: 4px;
+    padding: 10px 0;
+  }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links a {
+    white-space: nowrap;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 13.5px;
+    font-weight: 500;
+    color: var(--ink-2);
+    transition: background 0.15s, color 0.15s;
+  }
+  .nav-links a:hover, .nav-links a.active {
+    background: var(--brand-soft);
+    color: var(--brand);
+    text-decoration: none;
+  }
+  .search-box {
+    position: relative;
+    flex-shrink: 0;
+  }
+  .search-box input {
+    width: 190px;
+    padding: 6px 28px 6px 11px;
+    border-radius: 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 13px;
+    outline: none;
+    transition: border-color 0.15s, width 0.2s;
+  }
+  .search-box input:focus {
+    border-color: var(--brand-mid);
+    width: 230px;
+  }
+  .search-clear {
+    position: absolute;
+    right: 6px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    color: var(--ink-3);
+    cursor: pointer;
+    font-size: 15px;
+    display: none;
+    padding: 0 4px;
+  }
+
+  /* Main */
+  main {
+    max-width: 1020px;
+    margin: 0 auto;
+    padding: 28px 18px 64px;
+  }
+
+  .search-banner {
+    display: none;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--accent-soft);
+    border: 1px solid var(--accent-border);
+    color: var(--ink);
+    padding: 10px 14px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 13.5px;
+  }
+
+  section.block {
+    margin-bottom: 34px;
+  }
+  .sec-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--border);
+  }
+  .sec-title-group { display: flex; align-items: center; gap: 10px; }
+  .sec-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    background: var(--brand-soft);
+    color: var(--brand);
+    border: 1px solid var(--brand-border);
+    font-weight: 700;
+    font-size: 14px;
+    flex-shrink: 0;
+  }
+  .sec-head h2 {
+    margin: 0;
+    font-size: 20px;
+    line-height: 1.3;
+    font-weight: 700;
+  }
+  .sec-meta {
+    font-size: 13px;
+    color: var(--ink-3);
+    font-weight: 500;
+  }
+
+  /* Cards & Grids */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px 22px;
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 14px;
+  }
+  .card h3 {
+    margin: 0 0 10px;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--ink);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .card p { margin: 0 0 8px; color: var(--ink-2); }
+  .card p:last-child { margin-bottom: 0; }
+  .card ul {
+    margin: 6px 0 0;
+    padding-left: 19px;
+    color: var(--ink-2);
+  }
+  .card li { margin-bottom: 6px; }
+  .card li:last-child { margin-bottom: 0; }
+
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  /* Timeline / Steps */
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+  .step {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--brand-mid);
+    border-radius: var(--radius-sm);
+    padding: 15px 15px 16px;
+    box-shadow: var(--shadow-sm);
+    position: relative;
+  }
+  .step-tag {
+    display: inline-block;
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--brand);
+    background: var(--brand-soft);
+    padding: 2px 8px;
+    border-radius: 999px;
+    margin-bottom: 7px;
+  }
+  .step h4 {
+    margin: 0 0 6px;
+    font-size: 14.5px;
+    font-weight: 700;
+  }
+  .step p {
+    margin: 0;
+    font-size: 13.2px;
+    color: var(--ink-2);
+    line-height: 1.6;
+  }
+
+  /* Callouts */
+  .callout {
+    border-radius: var(--radius);
+    padding: 16px 18px;
+    margin-bottom: 14px;
+    border: 1px solid var(--border);
+  }
+  .callout-danger {
+    background: var(--danger-soft);
+    border-color: var(--danger-border);
+  }
+  .callout-warn {
+    background: var(--warn-soft);
+    border-color: var(--warn-border);
+  }
+  .callout-brand {
+    background: var(--brand-soft);
+    border-color: var(--brand-border);
+  }
+  .callout-accent {
+    background: var(--accent-soft);
+    border-color: var(--accent-border);
+  }
+  .callout-title {
+    font-weight: 700;
+    font-size: 15px;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+  }
+  .callout-danger .callout-title { color: var(--danger); }
+  .callout-warn .callout-title { color: var(--warn); }
+  .callout-brand .callout-title { color: var(--brand); }
+  .callout-accent .callout-title { color: var(--accent); }
+  .callout ul { margin: 4px 0 0; padding-left: 19px; color: var(--ink-2); }
+  .callout li { margin-bottom: 5px; }
+
+  /* Tags / Pills */
+  .pill {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    vertical-align: middle;
+  }
+  .pill-green { background: var(--brand-soft); color: var(--brand); border: 1px solid var(--brand-border); }
+  .pill-blue { background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent-border); }
+  .pill-amber { background: var(--warn-soft); color: var(--warn); border: 1px solid var(--warn-border); }
+  .pill-red { background: var(--danger-soft); color: var(--danger); border: 1px solid var(--danger-border); }
+
+  /* Tables */
+  .table-wrap {
+    overflow-x: auto;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    background: var(--surface);
+    margin-bottom: 14px;
+    box-shadow: var(--shadow-sm);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.8px;
+    min-width: 580px;
+  }
+  th, td {
+    text-align: left;
+    padding: 11px 14px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    background: var(--surface-alt);
+    font-weight: 700;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+  tr:last-child td { border-bottom: none; }
+  td { color: var(--ink-2); }
+
+  /* Do / Don't comparison */
+  .compare-box {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 10px;
+  }
+  .compare-col {
+    border-radius: 10px;
+    padding: 13px 15px;
+    font-size: 13.6px;
+  }
+  .compare-bad {
+    background: var(--danger-soft);
+    border: 1px solid var(--danger-border);
+  }
+  .compare-good {
+    background: var(--brand-soft);
+    border: 1px solid var(--brand-border);
+  }
+  .compare-col strong { display: block; margin-bottom: 6px; }
+  .compare-bad strong { color: var(--danger); }
+  .compare-good strong { color: var(--brand); }
+
+  /* Indirect Ratio Bars */
+  .ratio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin: 12px 0;
+  }
+  .ratio-item {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 13px 15px;
+    text-align: center;
+  }
+  .ratio-pct {
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--brand);
+    line-height: 1.2;
+  }
+  .ratio-desc {
+    font-size: 12.8px;
+    color: var(--ink-2);
+    margin-top: 4px;
+  }
+
+  /* Interactive Checklist */
+  .checklist-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 9px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    margin-bottom: 8px;
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s;
+  }
+  .checklist-item:hover { background: var(--surface-alt); }
+  .checklist-item input {
+    margin-top: 4px;
+    width: 16px;
+    height: 16px;
+    accent-color: var(--brand-mid);
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+  .checklist-item.checked {
+    opacity: 0.68;
+    border-color: var(--brand-border);
+    background: var(--brand-soft);
+  }
+  .checklist-item.checked .cl-text { text-decoration: line-through; }
+  .cl-text { font-size: 14px; color: var(--ink); }
+  .cl-sub { display: block; font-size: 12.5px; color: var(--ink-3); margin-top: 2px; }
+  .progress-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+    font-size: 13.5px;
+    color: var(--ink-2);
+  }
+  .progress-bar {
+    flex: 1;
+    height: 8px;
+    border-radius: 999px;
+    background: var(--surface-alt);
+    overflow: hidden;
+    border: 1px solid var(--border);
+  }
+  .progress-fill {
+    height: 100%;
+    width: 0%;
+    background: var(--brand-mid);
+    transition: width 0.2s ease;
+  }
+
+  /* Agenda mini bar */
+  .agenda-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .agenda-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px 15px;
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.15s ease, border-color 0.15s ease;
+    display: block;
+    color: inherit;
+  }
+  .agenda-item:hover {
+    transform: translateY(-2px);
+    border-color: var(--brand-mid);
+    text-decoration: none;
+  }
+  .agenda-time {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--brand);
+    margin-bottom: 4px;
+  }
+  .agenda-title {
+    font-size: 14.5px;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 4px;
+  }
+  .agenda-org {
+    font-size: 12.5px;
+    color: var(--ink-3);
+  }
+
+  /* Highlight search matches */
+  .searchable.dimmed { opacity: 0.25; }
+  .searchable.matched {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  footer {
+    max-width: 1020px;
+    margin: 0 auto;
+    padding: 20px 18px 46px;
+    border-top: 1px solid var(--border);
+    font-size: 13px;
+    color: var(--ink-3);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  @media (max-width: 820px) {
+    .kpi-strip, .steps, .agenda-grid, .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .nav-inner { flex-wrap: wrap; padding-bottom: 8px; }
+    .search-box { width: 100%; }
+    .search-box input, .search-box input:focus { width: 100%; }
+  }
+  @media (max-width: 600px) {
+    .grid-2, .grid-3, .compare-box, .ratio-grid, .steps, .agenda-grid { grid-template-columns: 1fr; }
+    .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .card { padding: 16px; }
+    .hero { padding: 28px 16px 26px; }
+  }
+
+  @media print {
+    .nav-wrap, .hero-actions, .search-banner { display: none !important; }
+    body { background: #fff; color: #000; font-size: 12.5px; }
+    .hero { background: #14532d !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .card, .step, .callout, .table-wrap { break-inside: avoid; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-top">
+      <span class="badge">会议纪要与实操指南 · 2026-12-17</span>
+      <div class="hero-actions">
+        <button class="btn-ghost" id="themeToggle" type="button" aria-label="切换深浅色主题">🌙 深色</button>
+        <button class="btn-ghost" onclick="window.print()" type="button">🖨️ 打印 / 存PDF</button>
+      </div>
+    </div>
+    <h1>国家重点研发计划重点专项<br/>2027年度项目综合绩效评价动员会</h1>
+    <p class="hero-sub">系统梳理农业农村部科技发展中心与国家农业科学数据中心发布的综合绩效评价流程、八类通用考核指标认定、科技报告编制规范、财务审计负面清单及科学数据汇交全流程。</p>
+    <div class="meta-row">
+      <span class="meta-item">📅 2026年12月17日 08:30–12:22</span>
+      <span class="meta-item">🏛️ 农业农村部科技发展中心 · 中央农广校云课堂</span>
+      <span class="meta-item">📄 适用对象：项目/课题承担与参与单位</span>
+    </div>
+    <div class="kpi-strip">
+      <div class="kpi-card">
+        <div class="kpi-num">2个月 / 4个月</div>
+        <div class="kpi-label">期满2个月内课题验收 · 整体4个月周期</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-num">8类通用指标</div>
+        <div class="kpi-label">专利/论文/软著平台/示范面积认定细则</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-num">3科目×3笔</div>
+        <div class="kpi-label">财务预审抽查设备/业务/劳务大额凭证</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-num">2年 / 5年 / 7年</div>
+        <div class="kpi-label">财预〔2026〕58号结余资金留用硬期限</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="nav-wrap" aria-label="章节导航">
+  <div class="nav-inner">
+    <div class="nav-links" id="navLinks">
+      <a href="#overview" class="active">议程概览</a>
+      <a href="#sec-eval">一、评价流程与指标</a>
+      <a href="#sec-report">二、科技报告编制</a>
+      <a href="#sec-finance">三、资金与审计红线</a>
+      <a href="#sec-data">四、科学数据汇交</a>
+      <a href="#sec-checklist">提交前自查清单</a>
+    </div>
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="搜索关键词，如：论文、结余…" aria-label="搜索关键词" />
+      <button class="search-clear" id="searchClear" type="button" aria-label="清除搜索">×</button>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <div class="search-banner" id="searchBanner">
+    <span id="searchSummary"></span>
+    <button type="button" id="searchResetBtn" style="border:none;background:none;color:var(--accent);font-weight:600;cursor:pointer;">清除筛选</button>
+  </div>
+
+  <!-- 议程概览 -->
+  <section id="overview" class="block">
+    <div class="sec-head">
+      <div class="sec-title-group">
+        <span class="sec-num">0</span>
+        <h2>会议四大板块时间线</h2>
+      </div>
+      <span class="sec-meta">点击卡片直达对应章节</span>
+    </div>
+    <div class="agenda-grid">
+      <a class="agenda-item" href="#sec-eval">
+        <div class="agenda-time">08:56 – 09:52</div>
+        <div class="agenda-title">一、评价流程、共性问题与指标认定</div>
+        <div class="agenda-org">郑戈开场讲话 · 农业农村部科技发展中心</div>
+      </a>
+      <a class="agenda-item" href="#sec-report">
+        <div class="agenda-time">09:56 – 10:44</div>
+        <div class="agenda-title">二、科技报告编制要点与避坑</div>
+        <div class="agenda-org">全流程资料关系 · GB/T 国标规范</div>
+      </a>
+      <a class="agenda-item" href="#sec-finance">
+        <div class="agenda-time">10:48 – 11:16</div>
+        <div class="agenda-title">三、资金管理、预算调剂与审计红线</div>
+        <div class="agenda-org">财教〔2025〕2号 · 财预〔2026〕58号</div>
+      </a>
+      <a class="agenda-item" href="#sec-data">
+        <div class="agenda-time">11:34 – 12:08</div>
+        <div class="agenda-title">四、科学数据汇交政策与系统实操</div>
+        <div class="agenda-org">国家农业科学数据中心 · agridata.cn</div>
+      </a>
+    </div>
+  </section>
+
+  <!-- 一、综合绩效评价流程与指标 -->
+  <section id="sec-eval" class="block">
+    <div class="sec-head">
+      <div class="sec-title-group">
+        <span class="sec-num">一</span>
+        <h2>综合绩效评价流程、共性问题与指标认定</h2>
+      </div>
+      <span class="sec-meta">08:56 – 09:52 · 农业农村部科技发展中心</span>
+    </div>
+
+    <div class="steps searchable">
+      <div class="step">
+        <span class="step-tag">阶段 1 · 筹备</span>
+        <h4>制定方案并启动</h4>
+        <p>专业机构制定综合绩效评价方案报科技司，科技司会同相关司局审核后正式启动评价工作。</p>
+      </div>
+      <div class="step">
+        <span class="step-tag">阶段 2 · 期满后2个月内</span>
+        <h4>课题绩效评价</h4>
+        <p>项目承担单位择优选聘有资质事务所开展结题审计并备案；组建 <strong>≥7人</strong> 专家组完成课题验收（单课题/青年/中小企业项目建议单位内预评价）。</p>
+      </div>
+      <div class="step">
+        <span class="step-tag">阶段 3 · 提交与预审</span>
+        <h4>形式审查 + 财务预审</h4>
+        <p>国科管系统提交自评报告、科技报告、审计报告、数据汇交凭证等；财务预审从<strong>设备费、业务费、劳务费各抽3笔大额支出</strong>核查凭证及附件。</p>
+      </div>
+      <div class="step">
+        <span class="step-tag">阶段 4 · 整体约4个月</span>
+        <h4>项目评价与结果运用</h4>
+        <p>由最终用户代表、技术、管理、产业和财务专家组成专家组开展评价，形成<strong>优秀 / 合格 / 不通过</strong>结论并确定结余资金处置。</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card searchable">
+        <h3><span class="pill pill-green">通过</span> 优秀 / 合格与结余资金</h3>
+        <ul>
+          <li><strong>优秀</strong>：按期高质量或超额完成任务书目标任务，对产业发展等具有重大促进作用。</li>
+          <li><strong>合格</strong>：按期完成或基本完成项目任务书确定的目标和任务。</li>
+          <li><strong>结余留用</strong>：通过评价的，结余资金留归承担单位统筹用于科研活动直接支出（优先考虑原团队）。</li>
+          <li><strong>超比例说明</strong>：中央财政结余占比 <strong>&gt;10%</strong> 须提交原因说明；占比 <strong>&gt;30%</strong> 须提交盘活使用计划（按 <code>财预〔2026〕58号</code> 执行）。</li>
+        </ul>
+      </div>
+      <div class="card searchable">
+        <h3><span class="pill pill-red">不通过</span> 追责认定与科研诚信</h3>
+        <ul>
+          <li><strong>免于追责</strong>：因不可抗拒因素或非主观因素未完成主要目标和任务。</li>
+          <li><strong>纳入诚信记录</strong>：非不可抗拒因素未完成主要目标任务；资金使用严重违法违规；材料数据弄虚作假；未按要求报批重大调整事项；不配合评价工作（具其一即不通过）。</li>
+          <li><strong>经费处置</strong>：未通过评价的，由专业机构开展经费复核，<strong>收回结余经费</strong>统筹用于专项后续支出。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="callout callout-danger searchable">
+      <div class="callout-title">⚠️ 共性问题与典型失信红线（定性/处理依据：科技部令第24号）</div>
+      <ul>
+        <li><strong>未完成关键核心指标</strong>：装备、产品等关键研发任务或论文、专利指标未达标。</li>
+        <li><strong>考核方式不符</strong>：任务书要求“第三方评价”，实际仅提交“专家评议结果”。</li>
+        <li><strong>非参与单位成果冲抵</strong>：使用项目承担单位的<strong>全资二级单位（独立法人、未列入参与单位）</strong>成果充抵考核指标，不予认可。</li>
+        <li><strong>佐证力不足 / 配套资金未到位</strong>：应用示范证明无法佐证产量提升、地力提升等效益类指标。</li>
+        <li><strong>严打造假与私降指标</strong>：典型案例包括多县应用证明数据完全雷同且出现相同计算错误、虚增辐射面积 300 万亩、擅自将核心试验区增产 8% 改为示范区增产 5%——均取消一定期限内承担/参与财政科技活动资格，并记入<strong>科研诚信严重失信行为数据库</strong>。</li>
+      </ul>
+    </div>
+
+    <div class="card searchable">
+      <h3>📋 通用考核指标认定指南（8大类核心要求）</h3>
+      <div class="grid-2" style="margin-top:10px;">
+        <div class="callout callout-brand" style="margin-bottom:0;">
+          <div class="callout-title">① 专利</div>
+          <ul>
+            <li>须在<strong>项目执行期内提交申请</strong>并于综合绩效评价前获授权（发明/实用新型/国际发明）。</li>
+            <li>以专利证书或授权通知书为依据，<strong>必须同时附含项目资助信息的专利声明材料</strong>。</li>
+          </ul>
+        </div>
+        <div class="callout callout-brand" style="margin-bottom:0;">
+          <div class="callout-title">③ 论文 &amp; ⑥ 新理论</div>
+          <ul>
+            <li><strong>一般论文</strong>：中文核心期刊，或 JCR 学科排名前 50%（含）；录用未发表凭录用证明 + 首页 + 承诺函。</li>
+            <li><strong>高水平论文</strong>：JCR 学科排名前 <strong>5%（含）</strong>，或中国科技期刊卓越行动计划领军期刊，<strong>须附期刊分级证明</strong>。</li>
+            <li><strong>新理论/新机制</strong>：约定以高水平论文验收的，须附<strong>论文全文</strong>证明与项目新机理的相关性。</li>
+          </ul>
+        </div>
+        <div class="callout callout-accent" style="margin-bottom:0;">
+          <div class="callout-title">④ 软件 / 数据库 / 系统 / 平台 / 模型</div>
+          <ul>
+            <li>按任务书约定提供第三方检测/测试/评估报告、成果评价报告、使用报告或专家论证意见；约定软著的须提供执行期内申请并授权的软著证书。</li>
+            <li><strong>硬性要求</strong>：验收时必须提供<strong>除项目参与单位之外的外部用户使用记录或用户单位证明</strong>。</li>
+          </ul>
+        </div>
+        <div class="callout callout-accent" style="margin-bottom:0;">
+          <div class="callout-title">⑧ 应用示范 / 推广 / 辐射面积</div>
+          <ul>
+            <li><strong>示范面积</strong>：县级及以上农林水科、农垦/农机/农技推广等部门或示范单位出具证明，<strong>须附四至坐标</strong>（特殊地形可附地图及准确位置描述）。</li>
+            <li><strong>推广/辐射面积</strong>：主管部门、企业或用户证明 + 销售记录/技术推广或培训资料。</li>
+            <li><strong>效益类指标</strong>：涉及产量、品质、经济效益、药剂防效、地力提升的，须另附<strong>专家组或有资质第三方出具的测产/检测报告</strong>。</li>
+          </ul>
+        </div>
+      </div>
+      <p style="margin-top:12px;font-size:13.2px;color:var(--ink-3);">注：其余通用类别还包含 ② 标准、⑤ 技术、⑦ 人才培养，均须对照任务书约定考核方式备齐规范佐证。</p>
+    </div>
+  </section>
+
+  <!-- 二、科技报告编制要点 -->
+  <section id="sec-report" class="block">
+    <div class="sec-head">
+      <div class="sec-title-group">
+        <span class="sec-num">二</span>
+        <h2>科技报告编制要点与常见问题</h2>
+      </div>
+      <span class="sec-meta">09:56 – 10:44 · 国标规范与写作实务</span>
+    </div>
+
+    <div class="callout callout-accent searchable">
+      <div class="callout-title">🔗 全流程核心资料的内在关系</div>
+      <ul>
+        <li><strong>自评价报告</strong>：聚焦任务书<strong>考核指标完成情况</strong>，包含资金执行与组织管理内容。</li>
+        <li><strong>科技报告 &amp; 科学数据汇交</strong>：必须覆盖<strong>全部研究内容（范围大于考核指标）</strong>；科技报告章节名与数据集名称可将考核指标“翻译”为对应“技术内容名称”。</li>
+        <li><strong>遵循三大国标</strong>：<code>GB/T 7713.3-2014</code>（科技报告编写规则）、<code>GB/T 15416-2014</code>（编号规则）、<code>GB/T 30534-2026</code>（2026年新修订保密等级代码与标识）。</li>
+      </ul>
+    </div>
+
+    <div class="card searchable">
+      <h3>🧭 编写核心原则：把“考核指标”翻译回“技术内容”</h3>
+      <p>科技报告是一种独特的技术文献体裁，主体骨架始终是<strong>技术研究本身</strong>，而不是工作总结或指标对照表。</p>
+      <div class="compare-box">
+        <div class="compare-col compare-bad">
+          <strong>❌ 写偏了（管理性 / 指标式标题）</strong>
+          <ul>
+            <li>“项目总体进展”“课题执行情况”</li>
+            <li>“导热系数指标完成情况”</li>
+            <li>直接照搬年度执行报告或结题验收报告，保留大量经费/财务内容</li>
+            <li>结论空泛夸大（如“完全证明了某理论正确性”）</li>
+          </ul>
+        </div>
+        <div class="compare-col compare-good">
+          <strong>✅ 正确写法（技术性标题 + 可复现深度）</strong>
+          <ul>
+            <li>“XX材料导热性能调控与测试”“XX制备工艺对导热性能的影响”</li>
+            <li>完整记录材料原料、设备仪器、实验设计、工艺参数、数据结果与分析，<strong>让同行读者能复现研究过程</strong></li>
+            <li>改写管理类报告时，<strong>删除财务/经费信息</strong>，突出技术方法与结果评述</li>
+            <li>结论写成“价值宣言”：用数据说明目标达成 + 理论/技术/品种硬核突破 + 客观承认局限性</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-3">
+      <div class="card searchable">
+        <h3>📐 结构与字数规范</h3>
+        <ul>
+          <li><strong>正文篇幅</strong>：不设上限，以说清研究全过程为准。</li>
+          <li><strong>摘要受控</strong>：中文摘要一般 <strong>300–600 字</strong>（不宜超 1000 字），英文约 300 词。</li>
+          <li><strong>目录层级</strong>：保留 <strong>2 个层级</strong>并自动生成。</li>
+        </ul>
+      </div>
+      <div class="card searchable">
+        <h3>📚 牵头分工与分册</h3>
+        <ul>
+          <li>由项目/课题牵头单位统一拟定提纲，标注各章责任单位，<strong>核查是否有考核指标遗漏未分配</strong>。</li>
+          <li>建议按成果<strong>独立成册或成章</strong>，不要整项目通篇堆砌图表和文献。</li>
+          <li>分卷/分册编写时，第一册列总目次，其余分册可只列本分册目次。</li>
+        </ul>
+      </div>
+      <div class="card searchable">
+        <h3>🔍 自查三大重点</h3>
+        <ul>
+          <li><strong>覆盖度</strong>：任务书所有技术指标、性能参数和试验条件在正文是否都能找到对应内容？</li>
+          <li><strong>深度</strong>：提及指标处是否有充分实验数据与结果分析支撑？</li>
+          <li><strong>要素完整</strong>：引言（背景/前人工作/理论基础/设想目标）与结论是否齐全？</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 三、资金管理与财务审计 -->
+  <section id="sec-finance" class="block">
+    <div class="sec-head">
+      <div class="sec-title-group">
+        <span class="sec-num">三</span>
+        <h2>资金管理、预算调剂与财务审计红线</h2>
+      </div>
+      <span class="sec-meta">10:48 – 11:16 · 财教〔2025〕2号 &amp; 财预〔2026〕58号</span>
+    </div>
+
+    <div class="table-wrap searchable">
+      <table>
+        <thead>
+          <tr>
+            <th>调剂级别</th>
+            <th>涉及事项</th>
+            <th>审批 / 备案权限</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="pill pill-red">重大调整</span></td>
+            <td>变更项目承担单位、项目负责人、项目实施周期、项目主要研究目标与考核指标、项目预算总额调剂</td>
+            <td>国科管申请 + 书面材料 → 专业机构审核评估 → <strong>报主责单位批准</strong></td>
+          </tr>
+          <tr>
+            <td><span class="pill pill-amber">重要调整</span></td>
+            <td>不影响项目整体计划的：变更课题承担/参与单位、课题负责人、课题实施周期、课题主要目标指标、课题间预算调剂（总预算不变）</td>
+            <td>国科管申请 + 书面材料 → <strong>专业机构审核批准</strong></td>
+          </tr>
+          <tr>
+            <td><span class="pill pill-blue">一般调整</span></td>
+            <td>变更课题技术路线、除项目/课题负责人外的其他参与人员调整；课题中央财政总额不变的参与单位间调剂；其他来源资金单位间调剂</td>
+            <td><strong>项目承担单位自行审批实施</strong> + 报专业机构备案 + 国科管变更</td>
+          </tr>
+          <tr>
+            <td><span class="pill pill-green">自主调剂</span></td>
+            <td>课题内设备费调剂（所在单位审批）；除设备费外其他直接费用调剂（课题负责人自主安排）；间接费用<strong>不得调增</strong>（协商一致可调减用于直接费用）</td>
+            <td><strong>自行审批后执行，无需报专业机构审批或备案</strong>（注意：若设备购置费调增，须按比例调减间接费用）</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="grid-2">
+      <div class="card searchable">
+        <h3>⚖️ 三方责任链（层层递进、责任倒查）</h3>
+        <ul>
+          <li><strong>会计责任（第一道防线）</strong>：承担单位（法人）是责任主体，项目负责人是直接责任人，对开支的<strong>合规性、合理性、真实性、相关性</strong>负责。</li>
+          <li><strong>审计责任（独立鉴证）</strong>：会计师事务所对资金决算独立核查、如实反映；协助造假或未勤勉尽责将被追责。</li>
+          <li><strong>专家评议责任（专业裁量）</strong>：财务专家在审计确认的事实框架内评判，<strong>无权“豁免”审计查出的事实问题</strong>。</li>
+        </ul>
+      </div>
+      <div class="card searchable">
+        <h3>🏦 拨付时限、单独核算与档案公开</h3>
+        <ul>
+          <li><strong>30日拨付红线</strong>：任务书签订后 30 日内拨付首笔资金，结题审计会以 <strong>30 日</strong>为切入点核查项目→课题→参与单位拨付是否及时；<strong>课题参与单位不得再向外转拨</strong>。</li>
+          <li><strong>单独核算 ≠ 另设账套</strong>：在单位法定账簿内设项目辅助明细账/明细科目即可；<strong>另建账套会形成“账外账”，反而违规</strong>。</li>
+          <li><strong>全链条档案与公开</strong>：保存票据 + 合同 + 招采 + 会议纪要 + 调整批复；单位内部公开立项、人员、间接费、外拨、结余与大型设备；<strong>每年11月底前</strong>报送年度执行报告（含财务）。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card searchable">
+      <h3>🚫 中央财政直接费用各科目高频负面清单</h3>
+      <div class="grid-2" style="margin-top:10px;">
+        <div class="callout callout-danger" style="margin-bottom:0;">
+          <div class="callout-title">1. 设备费 &amp; 材料费</div>
+          <ul>
+            <li><strong>禁购</strong>：办公电脑/打印机/空调等通用办公设备家具、生产性/基建设备、单位自有设备租赁费、执行期外支出。</li>
+            <li><strong>禁突击与规避</strong>：不得临近结题突击买设备；不得把全部预算调剂买设备；不得拆分耗材规避固定资产入库或招标采购。</li>
+            <li><strong>材料费禁列</strong>：硒鼓/墨盒/打印纸等办公耗材、生产/基建材料、与项目无关材料及关联利益输送。</li>
+          </ul>
+        </div>
+        <div class="callout callout-danger" style="margin-bottom:0;">
+          <div class="callout-title">2. 燃料动力费 &amp; 会议/差旅/国际交流费</div>
+          <ul>
+            <li><strong>燃料动力费</strong>：单位日常公共水电气和行政能耗须走间接费；不能单独计量的须科学分摊并附工时记录，<strong>严禁按固定比例、人头或拨款占比估算分摊</strong>；禁报个人油费/过路费。</li>
+            <li><strong>会议/差旅</strong>：落实过紧日子要求，禁虚报人数天数、禁旅游/变相旅游/礼品/超标报销；国内差旅伙食、市内交通及难取票住宿可实行包干制。</li>
+          </ul>
+        </div>
+        <div class="callout callout-warn" style="margin-bottom:0;">
+          <div class="callout-title">3. 出版 / 文献 / 知识产权费（破除“唯论文”）</div>
+          <ul>
+            <li><strong>禁列</strong>：通用软件（系统/办公软件）、日常固话/手机/网费、<strong>论文润色/修改/翻译费</strong>、未标注本项目资助的版面费、把核心软件开发任务整体外包。</li>
+            <li><strong>版面费从严（国科发监〔2020〕37号）</strong>：仅代表作和“三类高质量论文”可据实列支；<strong>单篇版面费超 2 万元</strong>须经本单位学术委员会必要性审核；<strong>黑名单与预警期刊禁报</strong>；严禁用专项资金发论文奖励。</li>
+          </ul>
+        </div>
+        <div class="callout callout-warn" style="margin-bottom:0;">
+          <div class="callout-title">4. 劳务费 &amp; 专家咨询费</div>
+          <ul>
+            <li><strong>严禁向有工资性收入的项目组成员</strong>发放劳务费，也不得向项目/课题成员及项目管理人员发放专家咨询费（此类人员激励应走间接费用绩效）。</li>
+            <li><strong>严禁</strong>：现金发放、发给无关人员或家人亲属、虚构名单合同、向学生发放后再回收套现、列支执行期外支出。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card searchable">
+        <h3>💼 间接费用与其他来源资金</h3>
+        <p>间接费用按<strong>课题直接费用扣除设备购置费</strong>后的分段上限核定：</p>
+        <div class="ratio-grid">
+          <div class="ratio-item">
+            <div class="ratio-pct">30%</div>
+            <div class="ratio-desc">500万元及以下部分</div>
+          </div>
+          <div class="ratio-item">
+            <div class="ratio-pct">25%</div>
+            <div class="ratio-desc">500万–1000万元部分</div>
+          </div>
+          <div class="ratio-item">
+            <div class="ratio-pct">20%</div>
+            <div class="ratio-desc">1000万元以上部分</div>
+          </div>
+        </div>
+        <ul>
+          <li><strong>间接费使用</strong>：可全部用于绩效支出并向突出团队倾斜（<strong>不得平均分配，非项目人员不得领</strong>）；日常办公设备/耗材/审计费/维保费等一般可在间接费列支，但禁列接待费/罚款/赞助/个人生活用品。</li>
+          <li><strong>其他来源资金（地方/自筹/社会）</strong>：须有出资承诺，<strong>仅限货币资金</strong>（不得用实物资产或其他中央财政资金充抵），同样单独核算、及时足额到位。</li>
+        </ul>
+      </div>
+
+      <div class="card searchable">
+        <h3>⏳ 结余资金留用新规（财预〔2026〕58号）</h3>
+        <ul>
+          <li><strong>满 2 年节点</strong>：结余资金自允许留用之日起满 2 年仍未使用完的，承担单位须自<strong>第 3 年起 3 个月内</strong>制定剩余资金使用方案（明确安排与时间节点），报主管部门或专业机构备案执行。</li>
+          <li><strong>最长期限上限</strong>：
+            <ul>
+              <li>一般科研项目：最长再使用 3 年（自留用起累计<strong>满 5 年</strong>）；</li>
+              <li>继续用于基础研究：最长再使用 5 年（自留用起累计<strong>满 7 年</strong>）。</li>
+            </ul>
+          </li>
+          <li><strong>过渡期规则</strong>：截至通知印发日已留用 2 年以上的，视为满 2 年，须在印发后 <strong>6 个月内</strong>制定使用方案。</li>
+          <li><strong>逾期回收</strong>：超时未用完或未按时制定使用方案的，由主管部门/专业机构督促<strong>按原渠道交回中央财政</strong>。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 四、科学数据汇交 -->
+  <section id="sec-data" class="block">
+    <div class="sec-head">
+      <div class="sec-title-group">
+        <span class="sec-num">四</span>
+        <h2>科学数据汇交政策与系统实操</h2>
+      </div>
+      <span class="sec-meta">11:34 – 12:08 · 国家农业科学数据中心（agridata.cn）</span>
+    </div>
+
+    <div class="steps searchable">
+      <div class="step">
+        <span class="step-tag">步骤 1</span>
+        <h4>编制并提交汇交计划</h4>
+        <p>每个数据集一条描述信息（名称须含时间+主题，空间数据含比例尺；同时填数据量与记录数及单位）。需先经项目管理方审核通过。</p>
+      </div>
+      <div class="step">
+        <span class="step-tag">步骤 2</span>
+        <h4>上报质量自查报告</h4>
+        <p>一个项目一份，在系统填写数据来源、采集加工方法、清洗质控与复用性说明。<strong>须在计划通过后方可上报</strong>。</p>
+      </div>
+      <div class="step">
+        <span class="step-tag">步骤 3</span>
+        <h4>上传数据实体审核</h4>
+        <p>每数据集一份实体（一般须含 Excel 实体）+ 数据说明文件；<strong>100MB–500GB</strong> 大数据使用「数据存取柜」加密上传。</p>
+      </div>
+      <div class="step">
+        <span class="step-tag">步骤 4</span>
+        <h4>生成凭证与公开共享</h4>
+        <p>审核通过后依据数据量和记录数生成<strong>汇交凭证</strong>；公开共享数据由中心分配唯一 <strong>CSTR 码</strong>并在门户检索。</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card searchable">
+        <h3>🛠️ 系统协作与实操提示</h3>
+        <ul>
+          <li><strong>项目主导 + 多人协作</strong>：汇交以<strong>项目为单位</strong>由承担单位主导；新版系统点击【填报任务】可生成邀请链接邀请课题人员（需先注册账号）协作填报各自数据集。</li>
+          <li><strong>五类提交材料（系统均有模板）</strong>：① 科学数据汇交计划、② 科学数据质量报告、③ 汇交内容实体、④ 数据说明文件、⑤ 辅助证明材料（支撑的论文/标准/专利，非必需）。</li>
+          <li><strong>保护期规则</strong>：保护期超过 <strong>12 个月（1年）</strong>须项目管理方审批盖章并上传 PDF 证明（单文件 ≤100M，最多 10 个），原则上<strong>最长不超过 3 年</strong>。</li>
+          <li><strong>拿不准可找专员</strong>：不确定需汇交哪些数据集，可联系中心服务专员依据任务书协助梳理（共享门户：<a href="https://www.agridata.cn" target="_blank" rel="noopener">https://www.agridata.cn</a>）。</li>
+        </ul>
+      </div>
+      <div class="callout callout-danger searchable" style="margin-bottom:14px;">
+        <div class="callout-title">🔒 科学数据汇交四项底线要求</div>
+        <ul>
+          <li><strong>首席负责、专人落实</strong>：尽早启动，充分预留数据整理和专家同行评审整改时间，提交节点以项目管理机构要求为准。</li>
+          <li><strong>质量第一、确保可复用</strong>：从计划到验收严抓数据真实性、完整性与标准化。</li>
+          <li><strong>隐私脱敏与分级</strong>：个人信息、隐私、敏感数据必须先做脱敏处理；重要数据与核心数据须提供专门说明材料。</li>
+          <li><strong>涉密不汇交</strong>：<strong>涉密数据中心不接收</strong>，严禁将涉密数据上传至非密汇交系统。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 行动自查清单 -->
+  <section id="sec-checklist" class="block">
+    <div class="sec-head">
+      <div class="sec-title-group">
+        <span class="sec-num">✓</span>
+        <h2>项目/课题结题前快速自查清单</h2>
+      </div>
+      <span class="sec-meta">点击可勾选，进度自动保存在本地浏览器</span>
+    </div>
+
+    <div class="card">
+      <div class="progress-row">
+        <span id="progressText">已完成 0 / 8 项</span>
+        <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+        <button type="button" id="resetChecklist" style="border:none;background:none;color:var(--ink-3);font-size:12.5px;cursor:pointer;">重置</button>
+      </div>
+      <div id="checklist">
+        <label class="checklist-item">
+          <input type="checkbox" data-id="c1" />
+          <span class="cl-text">核对课题验收时间节点（执行期满后 2 个月内）并提前择优选聘会计师事务所备案<span class="cl-sub">同步组建 ≥7 人课题验收专家组（注意回避与诚信承诺）。</span></span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" data-id="c2" />
+          <span class="cl-text">逐条核对任务书考核指标与约定考核方式，剔除非参与单位成果<span class="cl-sub">核查专利资助声明、高水平论文分区证明、软著/平台外部用户证明、示范面积四至坐标及第三方测产报告。</span></span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" data-id="c3" />
+          <span class="cl-text">按技术内容（而非管理性标题）编写科技报告提纲，覆盖全部研究内容<span class="cl-sub">确保剔除财务经费信息、摘要控字数、达到同行可复现的技术深度。</span></span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" data-id="c4" />
+          <span class="cl-text">梳理设备费、业务费、劳务费前 3 笔大额支出的全套原始凭证及附件<span class="cl-sub">应对中心财务预审抽查；核查合同、发票、验收单、出入库单、分摊工时记录是否齐全。</span></span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" data-id="c5" />
+          <span class="cl-text">逐项排查财务负面清单与预算调剂合规性<span class="cl-sub">重点核查：无账外账、30日拨付记录、无通用办公设备/耗材/论文润色费/违规劳务费、单篇超2万版面费学委会审批、重大/重要调整批复。</span></span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" data-id="c6" />
+          <span class="cl-text">核算中央财政结余资金比例及其他来源资金到位情况<span class="cl-sub">结余 &gt;10% 准备原因说明，&gt;30% 准备盘活使用计划；核对配套货币资金到账与单独核算凭证。</span></span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" data-id="c7" />
+          <span class="cl-text">尽早启动国家农业科学数据中心汇交计划审批与协作填报<span class="cl-sub">严格按“计划审核→质量自查→数据实体上传→拿汇交凭证”推进；超1年保护期提前走盖章审批。</span></span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" data-id="c8" />
+          <span class="cl-text">完成隐私脱敏与涉密排查，整理全链条科研与财务档案归档<span class="cl-sub">涉密数据严禁上传数据中心；落实单位内部信息公开与年度执行报告按期上报。</span></span>
+        </label>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>整理来源：2026年12月17日「国家重点研发计划重点专项2027年度项目综合绩效评价动员会」直播PPT及现场内容。</span>
+  <span>仅供项目团队内部学习参考，具体执行以专业机构正式通知与现行制度为准。</span>
+</footer>
+
+<script>
+  // Theme toggle
+  const htmlEl = document.documentElement;
+  const themeBtn = document.getElementById('themeToggle');
+  const savedTheme = localStorage.getItem('nkrdp-2027-theme');
+  if (savedTheme === 'dark' || savedTheme === 'light') {
+    htmlEl.setAttribute('data-theme', savedTheme);
+  }
+  function syncThemeBtn() {
+    const isDark = htmlEl.getAttribute('data-theme') === 'dark';
+    themeBtn.textContent = isDark ? '☀️ 浅色' : '🌙 深色';
+  }
+  syncThemeBtn();
+  themeBtn.addEventListener('click', () => {
+    const next = htmlEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    htmlEl.setAttribute('data-theme', next);
+    localStorage.setItem('nkrdp-2027-theme', next);
+    syncThemeBtn();
+  });
+
+  // Search filter
+  const searchInput = document.getElementById('searchInput');
+  const searchClear = document.getElementById('searchClear');
+  const searchBanner = document.getElementById('searchBanner');
+  const searchSummary = document.getElementById('searchSummary');
+  const searchResetBtn = document.getElementById('searchResetBtn');
+  const searchables = Array.from(document.querySelectorAll('.searchable'));
+
+  function applySearch() {
+    const q = searchInput.value.trim().toLowerCase();
+    searchClear.style.display = q ? 'block' : 'none';
+    if (!q) {
+      searchBanner.style.display = 'none';
+      searchables.forEach(el => el.classList.remove('dimmed', 'matched'));
+      return;
+    }
+    let hits = 0;
+    searchables.forEach(el => {
+      const text = el.textContent.toLowerCase();
+      if (text.includes(q)) {
+        el.classList.add('matched');
+        el.classList.remove('dimmed');
+        hits++;
+      } else {
+        el.classList.remove('matched');
+        el.classList.add('dimmed');
+      }
+    });
+    searchBanner.style.display = 'flex';
+    searchSummary.textContent = hits > 0
+      ? `关键词「${searchInput.value.trim()}」共命中 ${hits} 个要点卡片（已高亮边框）`
+      : `未找到包含「${searchInput.value.trim()}」的条目，请尝试更简短的关键词`;
+  }
+  searchInput.addEventListener('input', applySearch);
+  function resetSearch() {
+    searchInput.value = '';
+    applySearch();
+  }
+  searchClear.addEventListener('click', resetSearch);
+  searchResetBtn.addEventListener('click', resetSearch);
+
+  // Active nav highlight on scroll
+  const navLinks = Array.from(document.querySelectorAll('#navLinks a'));
+  const sections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const id = '#' + entry.target.id;
+        navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === id));
+      }
+    });
+  }, { rootMargin: '-20% 0px -65% 0px' });
+  sections.forEach(sec => observer.observe(sec));
+
+  // Interactive checklist with localStorage persistence
+  const CHECK_KEY = 'nkrdp-2027-checklist-v1';
+  const checkboxes = Array.from(document.querySelectorAll('#checklist input[type="checkbox"]'));
+  const progressText = document.getElementById('progressText');
+  const progressFill = document.getElementById('progressFill');
+  let savedChecks = {};
+  try { savedChecks = JSON.parse(localStorage.getItem(CHECK_KEY) || '{}'); } catch (e) {}
+
+  function updateChecklistUI() {
+    let done = 0;
+    checkboxes.forEach(cb => {
+      const label = cb.closest('.checklist-item');
+      label.classList.toggle('checked', cb.checked);
+      if (cb.checked) done++;
+    });
+    progressText.textContent = `已完成 ${done} / ${checkboxes.length} 项`;
+    progressFill.style.width = `${Math.round((done / checkboxes.length) * 100)}%`;
+  }
+  checkboxes.forEach(cb => {
+    if (savedChecks[cb.dataset.id]) cb.checked = true;
+    cb.addEventListener('change', () => {
+      savedChecks[cb.dataset.id] = cb.checked;
+      localStorage.setItem(CHECK_KEY, JSON.stringify(savedChecks));
+      updateChecklistUI();
+    });
+  });
+  document.getElementById('resetChecklist').addEventListener('click', () => {
+    checkboxes.forEach(cb => { cb.checked = false; });
+    savedChecks = {};
+    localStorage.removeItem(CHECK_KEY);
+    updateChecklistUI();
+  });
+  updateChecklistUI();
+</script>
+</body>
+</html>
