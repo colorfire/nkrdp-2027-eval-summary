@@ -623,6 +623,126 @@
     color: var(--ink-3);
   }
 
+  /* Screenshot Gallery & Lightbox */
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .shot-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    display: flex;
+    flex-direction: column;
+  }
+  .shot-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--brand-mid);
+    box-shadow: var(--shadow-md);
+  }
+  .shot-thumb {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    background: var(--surface-alt);
+    overflow: hidden;
+  }
+  .shot-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .shot-time-badge {
+    position: absolute;
+    left: 8px;
+    top: 8px;
+    background: rgba(15, 23, 42, 0.78);
+    color: #fff;
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 6px;
+    backdrop-filter: blur(4px);
+  }
+  .shot-meta {
+    padding: 10px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .shot-caption {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.4;
+  }
+  .shot-file {
+    font-size: 11.5px;
+    color: var(--ink-3);
+    white-space: nowrap;
+  }
+
+  .lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    background: rgba(2, 6, 23, 0.88);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    backdrop-filter: blur(4px);
+  }
+  .lightbox.open { display: flex; }
+  .lb-dialog {
+    max-width: 1080px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+  .lb-bar {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    color: #f8fafc;
+    font-size: 14px;
+    flex-wrap: wrap;
+  }
+  .lb-controls { display: flex; gap: 8px; align-items: center; }
+  .lb-btn {
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff;
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-size: 13px;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .lb-btn:hover { background: rgba(255, 255, 255, 0.22); text-decoration: none; }
+  .lb-img-wrap {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  .lb-img-wrap img {
+    max-width: 100%;
+    max-height: 80vh;
+    border-radius: 10px;
+    box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+    background: #0f172a;
+  }
+
   /* Highlight search matches */
   .searchable.dimmed { opacity: 0.25; }
   .searchable.matched {
@@ -645,13 +765,13 @@
 
   @media (max-width: 820px) {
     .kpi-strip, .steps, .agenda-grid, .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid-3, .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .nav-inner { flex-wrap: wrap; padding-bottom: 8px; }
     .search-box { width: 100%; }
     .search-box input, .search-box input:focus { width: 100%; }
   }
   @media (max-width: 600px) {
-    .grid-2, .grid-3, .compare-box, .ratio-grid, .steps, .agenda-grid { grid-template-columns: 1fr; }
+    .grid-2, .grid-3, .gallery-grid, .compare-box, .ratio-grid, .steps, .agenda-grid { grid-template-columns: 1fr; }
     .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .card { padding: 16px; }
     .hero { padding: 28px 16px 26px; }
@@ -712,6 +832,7 @@
       <a href="#sec-report">二、科技报告编制</a>
       <a href="#sec-finance">三、资金与审计红线</a>
       <a href="#sec-data">四、科学数据汇交</a>
+      <a href="#sec-shots">五、会议截图（22张）</a>
       <a href="#sec-checklist">提交前自查清单</a>
     </div>
     <div class="search-box">
@@ -1128,6 +1249,18 @@
     </div>
   </section>
 
+  <!-- 五、会议截图 -->
+  <section id="sec-shots" class="block">
+    <div class="sec-head">
+      <div class="sec-title-group">
+        <span class="sec-num">五</span>
+        <h2>会议过程截图留存（每 10 分钟记录 · 共 22 张）</h2>
+      </div>
+      <span class="sec-meta">点击任意图片查看大图、左右切换或下载原图</span>
+    </div>
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </section>
+
   <!-- 行动自查清单 -->
   <section id="sec-checklist" class="block">
     <div class="sec-head">
@@ -1187,6 +1320,23 @@
   <span>仅供项目团队内部学习参考，具体执行以专业机构正式通知与现行制度为准。</span>
 </footer>
 
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="截图大图预览">
+  <div class="lb-dialog">
+    <div class="lb-bar">
+      <span id="lbCaption"></span>
+      <div class="lb-controls">
+        <button class="lb-btn" id="lbPrev" type="button">← 上一张</button>
+        <button class="lb-btn" id="lbNext" type="button">下一张 →</button>
+        <a class="lb-btn" id="lbDownload" href="#" target="_blank" rel="noopener" download>⬇ 下载原图</a>
+        <button class="lb-btn" id="lbClose" type="button">✕ 关闭</button>
+      </div>
+    </div>
+    <div class="lb-img-wrap">
+      <img id="lbImg" src="" alt="会议截图大图" />
+    </div>
+  </div>
+</div>
+
 <script>
   // Theme toggle
   const htmlEl = document.documentElement;
@@ -1205,6 +1355,80 @@
     htmlEl.setAttribute('data-theme', next);
     localStorage.setItem('nkrdp-2027-theme', next);
     syncThemeBtn();
+  });
+
+  // Screenshot gallery & lightbox
+  const SHOTS = [
+    { file: '08-56.png', time: '08:56', title: '开场动员讲话（郑戈）' },
+    { file: '09-00.png', time: '09:00', title: '动员会开场阶段' },
+    { file: '09-10.png', time: '09:10', title: '综合绩效评价流程和重点' },
+    { file: '09-20.png', time: '09:20', title: '项目绩效评价流程与财务预审' },
+    { file: '09-30.png', time: '09:30', title: '共性问题及注意事项' },
+    { file: '09-40.png', time: '09:40', title: '通用考核指标认定指南（8大类）' },
+    { file: '09-50.png', time: '09:50', title: '应用示范/推广/辐射面积认定' },
+    { file: '10-00.png', time: '10:00', title: '全流程资料与申报书/任务书' },
+    { file: '10-10.png', time: '10:10', title: '科技报告正文基本要求' },
+    { file: '10-20.png', time: '10:20', title: '科技报告编写实操示例' },
+    { file: '10-30.png', time: '10:30', title: '科技报告结论与建议写法' },
+    { file: '10-40.png', time: '10:40', title: '科技报告字数与编排规范' },
+    { file: '10-50.png', time: '10:50', title: '预算执行与自主调剂规则' },
+    { file: '11-00.png', time: '11:00', title: '燃料动力费等财务注意事项' },
+    { file: '11-10.png', time: '11:10', title: '间接费用核定比例与使用' },
+    { file: '11-20.png', time: '11:20', title: '会议中场衔接' },
+    { file: '11-30.png', time: '11:30', title: '科学数据汇交板块开启' },
+    { file: '11-40.png', time: '11:40', title: '科学数据汇交政策与基本流程' },
+    { file: '11-50.png', time: '11:50', title: '汇交系统项目与任务协作维护' },
+    { file: '12-00.png', time: '12:00', title: '科学数据汇交内容与审核查看' },
+    { file: '12-10.png', time: '12:10', title: '会议总结与收尾阶段' },
+    { file: '12-20.png', time: '12:20', title: '直播结束前过渡页' }
+  ];
+  const galleryGrid = document.getElementById('galleryGrid');
+  const lightbox = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lbImg');
+  const lbCaption = document.getElementById('lbCaption');
+  const lbDownload = document.getElementById('lbDownload');
+  let currentShotIdx = 0;
+
+  SHOTS.forEach((shot, idx) => {
+    const card = document.createElement('div');
+    card.className = 'shot-card searchable';
+    card.innerHTML = `
+      <div class="shot-thumb">
+        <img src="screenshots/${shot.file}" alt="${shot.time} ${shot.title}" loading="lazy" />
+        <span class="shot-time-badge">${shot.time}</span>
+      </div>
+      <div class="shot-meta">
+        <span class="shot-caption">${shot.title}</span>
+        <span class="shot-file">${shot.file}</span>
+      </div>`;
+    card.addEventListener('click', () => openLightbox(idx));
+    galleryGrid.appendChild(card);
+  });
+
+  function openLightbox(idx) {
+    currentShotIdx = (idx + SHOTS.length) % SHOTS.length;
+    const s = SHOTS[currentShotIdx];
+    lbImg.src = `screenshots/${s.file}`;
+    lbImg.alt = `${s.time} ${s.title}`;
+    lbCaption.textContent = `[${currentShotIdx + 1}/${SHOTS.length}] ${s.time} · ${s.title}（${s.file}）`;
+    lbDownload.href = `screenshots/${s.file}`;
+    lbDownload.setAttribute('download', s.file);
+    lightbox.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLightbox() {
+    lightbox.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  document.getElementById('lbPrev').addEventListener('click', () => openLightbox(currentShotIdx - 1));
+  document.getElementById('lbNext').addEventListener('click', () => openLightbox(currentShotIdx + 1));
+  document.getElementById('lbClose').addEventListener('click', closeLightbox);
+  lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+  document.addEventListener('keydown', (e) => {
+    if (!lightbox.classList.contains('open')) return;
+    if (e.key === 'Escape') closeLightbox();
+    if (e.key === 'ArrowLeft') openLightbox(currentShotIdx - 1);
+    if (e.key === 'ArrowRight') openLightbox(currentShotIdx + 1);
   });
 
   // Search filter
